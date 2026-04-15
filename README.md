@@ -1,2 +1,2 @@
 # Hangman-Game
-Hangman Spiel in Java
+Hangman Spiel in Java über die Konsole
